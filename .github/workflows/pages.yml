@@ -34,7 +34,7 @@ jobs:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/configure-pages@v5
       - name: Install Chromium for Pages-path verification
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install chromium
       - run: npm run test:pages
       - uses: actions/upload-pages-artifact@v3
         with:
