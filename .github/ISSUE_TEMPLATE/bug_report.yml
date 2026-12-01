@@ -1,0 +1,52 @@
+name: Bug report
+description: Report reproducible behavior that does not match expectations.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include commercial dictionaries, personal learning records, credentials, or private deployment details.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: iPhone 15 / iOS 19 Safari, or macOS / Chrome 150
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Data source involved
+      options:
+        - Bundled starter data
+        - Imported word list
+        - Imported dictionary
+        - Backup/restore
+        - PWA/offline
+        - Other
+    validations:
+      required: true

@@ -1,0 +1,1591 @@
+{
+  "schemaVersion": 1,
+  "kind": "shici-dictionary",
+  "id": "open-starter-dictionary",
+  "name": "Open Starter Dictionary",
+  "description": "拾词开源版演示词典。英文释义与音标取自固定版本 ECDICT；例句、搭配和用法提示为拾词项目原创。",
+  "language": "en",
+  "createdAt": "2026-12-01",
+  "license": "MIT for ECDICT-derived data and original annotations",
+  "source": {
+    "name": "ECDICT",
+    "repository": "https://github.com/skywind3000/ECDICT",
+    "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "csvUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+    "csvSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/LICENSE",
+    "licenseSha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f",
+    "transformation": "Selected 40 rows, normalised phonetics, parsed senses, and added original examples, phrases, and usage notes authored for Shici."
+  },
+  "entries": [
+    {
+      "word": "abandon",
+      "phonetic": "ə'bændən",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the trait of lacking restraint or control; reckless freedom from inhibition or worry",
+          "translation": "n. 放任, 无拘束, 狂热",
+          "examples": [
+            {
+              "english": "The hikers had to abandon the route when the storm arrived.",
+              "chinese": "暴风雨来临时，徒步者不得不放弃原定路线。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "forsake, leave behind",
+          "translation": "vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "give up with the intent of never claiming again",
+          "translation": "vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "stop maintaining or insisting on; of ideas or claims",
+          "translation": "vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵",
+        "n. 放任, 无拘束, 狂热"
+      ],
+      "phrases": [
+        {
+          "phrase": "abandon a plan",
+          "meaning": "放弃计划"
+        },
+        {
+          "phrase": "with abandon",
+          "meaning": "尽情地；放纵地"
+        }
+      ],
+      "forms": [
+        "过去分词: abandoned",
+        "过去式: abandoned",
+        "现在分词: abandoning",
+        "第三人称单数: abandons"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "作动词时表示彻底放弃；作名词的 with abandon 表示毫不克制、尽情投入。"
+    },
+    {
+      "word": "abundant",
+      "phonetic": "ə'bʌndənt",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "present in great quantity",
+          "translation": "a. 丰富的, 充分的, 大量的",
+          "examples": [
+            {
+              "english": "The garden offered abundant evidence that spring had arrived.",
+              "chinese": "花园里处处可见春天到来的迹象。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 丰富的, 充分的, 大量的"
+      ],
+      "phrases": [
+        {
+          "phrase": "abundant evidence",
+          "meaning": "大量证据"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "accompany",
+      "phonetic": "ə'kʌmpəni",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "go or travel along with",
+          "translation": "vt. 陪伴, 伴随, 补充, 为...伴奏",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 陪伴, 伴随, 补充, 为...伴奏",
+        "vi. 伴奏, 伴唱"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去分词: accompanied",
+        "过去式: accompanied",
+        "现在分词: accompanying",
+        "第三人称单数: accompanies"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "acknowledge",
+      "phonetic": "ək'nɒlidʒ",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "report the receipt of",
+          "translation": "vt. 承认, 告知收悉, 答谢, 报偿",
+          "examples": [
+            {
+              "english": "Good feedback acknowledges the effort before suggesting a change.",
+              "chinese": "好的反馈会先肯定付出，再提出修改建议。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "express obligation, thanks, or gratitude for",
+          "translation": "vt. 承认, 告知收悉, 答谢, 报偿",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "accept as legally binding and valid",
+          "translation": "vt. 承认, 告知收悉, 答谢, 报偿",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "accept (someone) to be what is claimed or accept his power and authority",
+          "translation": "vt. 承认, 告知收悉, 答谢, 报偿",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 承认, 告知收悉, 答谢, 报偿",
+        "[经] 承认, 答谢, 收到的通知"
+      ],
+      "phrases": [
+        {
+          "phrase": "acknowledge receipt",
+          "meaning": "确认收到"
+        },
+        {
+          "phrase": "acknowledge a mistake",
+          "meaning": "承认错误"
+        }
+      ],
+      "forms": [
+        "过去式: acknowledged",
+        "过去分词: acknowledged",
+        "第三人称单数: acknowledges",
+        "现在分词: acknowledging"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "advocate",
+      "phonetic": "'ædvəkeit",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a person who pleads for a cause or propounds an idea",
+          "translation": "n. 提倡者, 拥护者",
+          "examples": [
+            {
+              "english": "She advocates a slower, more thoughtful way of learning.",
+              "chinese": "她主张一种更慢、更用心的学习方式。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a lawyer who pleads cases in court",
+          "translation": "n. 提倡者, 拥护者",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "n. 提倡者, 拥护者",
+        "vt. 主张, 提倡"
+      ],
+      "phrases": [
+        {
+          "phrase": "advocate for change",
+          "meaning": "倡导变革"
+        },
+        {
+          "phrase": "a strong advocate",
+          "meaning": "坚定的支持者"
+        }
+      ],
+      "forms": [
+        "过去分词: advocated",
+        "复数: advocates",
+        "现在分词: advocating",
+        "过去式: advocated",
+        "第三人称单数: advocates"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "ambiguous",
+      "phonetic": "æm'bigjuəs",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "having more than one possible meaning",
+          "translation": "a. 不明确的, 模棱两可的",
+          "examples": [
+            {
+              "english": "The instruction was ambiguous, so two people made different choices.",
+              "chinese": "这项指示模棱两可，两个人因此做了不同选择。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "having no intrinsic or objective meaning; not organized in conventional patterns",
+          "translation": "a. 不明确的, 模棱两可的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 不明确的, 模棱两可的",
+        "[法] 意思含糊的, 模棱两可的, 暧昧的"
+      ],
+      "phrases": [
+        {
+          "phrase": "an ambiguous statement",
+          "meaning": "含糊的陈述"
+        },
+        {
+          "phrase": "deliberately ambiguous",
+          "meaning": "故意含糊其辞"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "常用于描述语言、规则或态度存在两种以上解释；比 unclear 更强调“可能有两种理解”。"
+    },
+    {
+      "word": "anticipate",
+      "phonetic": "æn'tisipeit",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "act in advance of; deal with ahead of time",
+          "translation": "vt. 预期, 占先, 加速, 提前使用",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "realize beforehand",
+          "translation": "vt. 预期, 占先, 加速, 提前使用",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "be excited or anxious about",
+          "translation": "vt. 预期, 占先, 加速, 提前使用",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "be a forerunner of or occur earlier than",
+          "translation": "vt. 预期, 占先, 加速, 提前使用",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 预期, 占先, 加速, 提前使用",
+        "[医] 提前出现, 先期发生"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去分词: anticipated",
+        "现在分词: anticipating",
+        "过去式: anticipated",
+        "第三人称单数: anticipates"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "articulate",
+      "phonetic": "ɑ:'tikjulit",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "unite by forming a joint or joints",
+          "translation": "vt. 明白地说, 以关节连接, 使成为系统的整体",
+          "examples": [
+            {
+              "english": "He articulated the idea so clearly that everyone could follow it.",
+              "chinese": "他把这个想法表达得非常清楚，每个人都能跟上。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "express or state clearly",
+          "translation": "vt. 明白地说, 以关节连接, 使成为系统的整体",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "expressing yourself easily or characterized by clear expressive language",
+          "translation": "a. 发音清晰的, 口才好的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 发音清晰的, 口才好的",
+        "vt. 明白地说, 以关节连接, 使成为系统的整体"
+      ],
+      "phrases": [
+        {
+          "phrase": "articulate a vision",
+          "meaning": "清晰地阐述愿景"
+        }
+      ],
+      "forms": [
+        "过去分词: articulated",
+        "现在分词: articulating",
+        "第三人称单数: articulates",
+        "过去式: articulated"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "assume",
+      "phonetic": "ə'sju:m",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "take to be the case or to be true; accept without verification or proof",
+          "translation": "vt. 假定, 承担, 呈现",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "take on titles, offices, duties, responsibilities",
+          "translation": "vt. 假定, 承担, 呈现",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "take on a certain form, attribute, or aspect",
+          "translation": "vt. 假定, 承担, 呈现",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "occupy or take on",
+          "translation": "vt. 假定, 承担, 呈现",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 假定, 承担, 呈现",
+        "vi. 装腔作势, 僭越"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去分词: assumed",
+        "现在分词: assuming",
+        "过去式: assumed",
+        "第三人称单数: assumes"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "coherent",
+      "phonetic": "kəu'hiərənt",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "marked by an orderly, logical, and aesthetically consistent relation of parts",
+          "translation": "a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的",
+          "examples": [
+            {
+              "english": "A coherent essay connects every example to its central claim.",
+              "chinese": "连贯的文章会让每个例子都服务于中心论点。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "capable of thinking and expressing yourself in a clear and consistent manner",
+          "translation": "a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "(physics) of waves having a constant phase relation",
+          "translation": "a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "sticking together",
+          "translation": "a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的"
+      ],
+      "phrases": [
+        {
+          "phrase": "a coherent argument",
+          "meaning": "连贯的论证"
+        },
+        {
+          "phrase": "coherent with",
+          "meaning": "与……一致"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "既可描述论证、文章结构清晰一致，也可描述人的表达有条理。"
+    },
+    {
+      "word": "contemplate",
+      "phonetic": "'kɒntempleit",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "look at thoughtfully; observe deep in thought",
+          "translation": "vt. 注视, 沉思, 盘算",
+          "examples": [
+            {
+              "english": "She sat by the window and contemplated the decision for a while.",
+              "chinese": "她在窗边坐了一会儿，思考这个决定。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "consider as a possibility",
+          "translation": "vt. 注视, 沉思, 盘算",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 注视, 沉思, 盘算",
+        "vi. 冥思苦想"
+      ],
+      "phrases": [
+        {
+          "phrase": "contemplate a change",
+          "meaning": "考虑改变"
+        }
+      ],
+      "forms": [
+        "现在分词: contemplating",
+        "过去分词: contemplated",
+        "过去式: contemplated",
+        "第三人称单数: contemplates"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "convey",
+      "phonetic": "kən'vei",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "make known; pass on, of information",
+          "translation": "vt. 传达, 运输, 转让",
+          "examples": [
+            {
+              "english": "A single photograph can convey what a long description cannot.",
+              "chinese": "一张照片有时能传达长篇描述无法表达的内容。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "transfer to another",
+          "translation": "vt. 传达, 运输, 转让",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "transmit a title or property",
+          "translation": "vt. 传达, 运输, 转让",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 传达, 运输, 转让",
+        "[经] 转让(财产等), 搬运"
+      ],
+      "phrases": [
+        {
+          "phrase": "convey meaning",
+          "meaning": "传达含义"
+        }
+      ],
+      "forms": [
+        "过去分词: conveyed",
+        "现在分词: conveying",
+        "第三人称单数: conveys",
+        "过去式: conveyed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "discern",
+      "phonetic": "di'zə:n",
+      "senses": [
+        {
+          "partOfSpeech": "definition",
+          "definition": "v detect with the senses",
+          "translation": "",
+          "examples": [
+            {
+              "english": "It was hard to discern where the path ended and the mist began.",
+              "chinese": "很难分辨小路在哪里结束、雾气从哪里开始。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "v. 辨别, 看清楚, 了解"
+      ],
+      "phrases": [
+        {
+          "phrase": "discern a pattern",
+          "meaning": "辨认出规律"
+        },
+        {
+          "phrase": "hard to discern",
+          "meaning": "难以分辨"
+        }
+      ],
+      "forms": [
+        "过去分词: discerned",
+        "过去式: discerned",
+        "第三人称单数: discerns",
+        "现在分词: discerning"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "elaborate",
+      "phonetic": "i'læbəreit",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "add details, as to an account or idea; clarify the meaning of and discourse in a learned way, usually in writing",
+          "translation": "vt. 详细地说明, 用心地制作, 发挥",
+          "examples": [
+            {
+              "english": "Could you elaborate on how the schedule will work?",
+              "chinese": "你能详细说明这个时间表将如何运作吗？"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "produce from basic elements or sources; change into a more developed product",
+          "translation": "vt. 详细地说明, 用心地制作, 发挥",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "work out in detail",
+          "translation": "vt. 详细地说明, 用心地制作, 发挥",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "marked by complexity and richness of detail",
+          "translation": "a. 精细的, 详尽的, 精心计划(或制作)的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 精细的, 详尽的, 精心计划(或制作)的",
+        "vt. 详细地说明, 用心地制作, 发挥",
+        "vi. 变复杂, 作详细说明"
+      ],
+      "phrases": [
+        {
+          "phrase": "elaborate on",
+          "meaning": "详细说明"
+        },
+        {
+          "phrase": "an elaborate design",
+          "meaning": "精心复杂的设计"
+        }
+      ],
+      "forms": [
+        "过去分词: elaborated",
+        "过去式: elaborated",
+        "现在分词: elaborating",
+        "第三人称单数: elaborates"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "elusive",
+      "phonetic": "i'lu:siv",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "difficult to describe",
+          "translation": "a. 难懂的, 易忘的, 难以捉摸的",
+          "examples": [
+            {
+              "english": "The right word remained elusive until she stepped away from the screen.",
+              "chinese": "她离开屏幕一会儿后，才终于想到合适的词。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "skillful at eluding capture",
+          "translation": "a. 难懂的, 易忘的, 难以捉摸的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "difficult to detect or grasp by the mind or analyze",
+          "translation": "a. 难懂的, 易忘的, 难以捉摸的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 难懂的, 易忘的, 难以捉摸的"
+      ],
+      "phrases": [
+        {
+          "phrase": "an elusive goal",
+          "meaning": "难以实现的目标"
+        },
+        {
+          "phrase": "remain elusive",
+          "meaning": "仍然难以捉摸"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "emerge",
+      "phonetic": "i'mə:dʒ",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "come out into view, as from concealment",
+          "translation": "vi. 浮现, 形成, 出现, (事实)显露",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "become known or apparent",
+          "translation": "vi. 浮现, 形成, 出现, (事实)显露",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "come up to the surface of or rise",
+          "translation": "vi. 浮现, 形成, 出现, (事实)显露",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vi. 浮现, 形成, 出现, (事实)显露"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去式: emerged",
+        "过去分词: emerged",
+        "第三人称单数: emerges",
+        "现在分词: emerging"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "empathy",
+      "phonetic": "'empæθik",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "understanding and entering into another's feelings",
+          "translation": "n. 移情作用, 共鸣",
+          "examples": [
+            {
+              "english": "Empathy begins with listening long enough to understand another perspective.",
+              "chinese": "共情始于耐心倾听，理解另一种视角。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "n. 移情作用, 共鸣",
+        "[医] 移情, 神入"
+      ],
+      "phrases": [
+        {
+          "phrase": "empathy for",
+          "meaning": "对……的共情"
+        },
+        {
+          "phrase": "show empathy",
+          "meaning": "表现共情"
+        }
+      ],
+      "forms": [
+        "复数: empathies"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "强调理解并感受他人的处境；sympathy 更多指同情或哀悼。"
+    },
+    {
+      "word": "endorse",
+      "phonetic": "in'dɒ:s",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "sign as evidence of legal transfer",
+          "translation": "vt. 支持, 赞同, 背书于, 签署",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 支持, 赞同, 背书于, 签署",
+        "[经] 赞成, 背书"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去分词: endorsed",
+        "过去式: endorsed",
+        "现在分词: endorsing",
+        "第三人称单数: endorses"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "ephemeral",
+      "phonetic": "i'femərəl",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "lasting a very short time",
+          "translation": "a. 朝生暮死的, 短命的, 短暂的",
+          "examples": [
+            {
+              "english": "The rainbow was ephemeral, but everyone remembered it.",
+              "chinese": "彩虹只停留片刻，却留在了每个人的记忆里。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 朝生暮死的, 短命的, 短暂的",
+        "[医] 暂时的"
+      ],
+      "phrases": [],
+      "forms": [
+        "复数: ephemerals"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "evoke",
+      "phonetic": "i'vəuk",
+      "senses": [
+        {
+          "partOfSpeech": "definition",
+          "definition": "v call forth (emotions, feelings, and responses)",
+          "translation": "",
+          "examples": [
+            {
+              "english": "The old song evoked a summer she had almost forgotten.",
+              "chinese": "那首老歌唤起了她几乎遗忘的一个夏天。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "definition",
+          "definition": "v evoke or provoke to appear or occur",
+          "translation": "",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "definition",
+          "definition": "v deduce (a principle) or construe (a meaning)",
+          "translation": "",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "definition",
+          "definition": "v summon into action or bring into existence, often as if by magic",
+          "translation": "",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 唤起, 引起, 召(魂)",
+        "[法] 提审, 移送"
+      ],
+      "phrases": [
+        {
+          "phrase": "evoke a memory",
+          "meaning": "唤起回忆"
+        }
+      ],
+      "forms": [
+        "第三人称单数: evokes",
+        "过去分词: evoked",
+        "过去式: evoked",
+        "现在分词: evoking"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "feasible",
+      "phonetic": "'fi:zəbl",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "capable of being done with means at hand and circumstances as they are",
+          "translation": "a. 能实行的, 可行的, 适宜的",
+          "examples": [
+            {
+              "english": "The plan is feasible if we divide the work into smaller steps.",
+              "chinese": "如果把任务拆成更小的步骤，这个计划是可行的。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 能实行的, 可行的, 适宜的",
+        "[法] 可行的, 可执行的, 可完成的"
+      ],
+      "phrases": [
+        {
+          "phrase": "a feasible option",
+          "meaning": "可行的选择"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "强调在当前条件下能够实施，不只是理论上有可能性。"
+    },
+    {
+      "word": "flourish",
+      "phonetic": "'flʌriʃ",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a showy gesture",
+          "translation": "n. 挥舞, 炫耀, 茂盛, 兴旺, 华丽词藻",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "an ornamental embellishment in writing",
+          "translation": "n. 挥舞, 炫耀, 茂盛, 兴旺, 华丽词藻",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a display of ornamental speech or language",
+          "translation": "n. 挥舞, 炫耀, 茂盛, 兴旺, 华丽词藻",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "the act of waving",
+          "translation": "n. 挥舞, 炫耀, 茂盛, 兴旺, 华丽词藻",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vi. 繁荣, 茂盛, 活跃, 手舞足蹈",
+        "vt. 挥舞, 夸耀",
+        "n. 挥舞, 炫耀, 茂盛, 兴旺, 华丽词藻"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去式: flourished",
+        "过去分词: flourished",
+        "现在分词: flourishing",
+        "复数: flourishes",
+        "第三人称单数: flourishes"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "foster",
+      "phonetic": "'fɒstə",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "United States songwriter whose songs embody the sentiment of the South before the American Civil War (1826-1864)",
+          "translation": "",
+          "examples": [
+            {
+              "english": "Small daily habits foster lasting confidence.",
+              "chinese": "每天的小习惯会培养持久的信心。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "promote the growth of",
+          "translation": "vt. 养育, 抚育, 培养, 鼓励, 抱(希望)",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "bring up under fosterage; of children",
+          "translation": "vt. 养育, 抚育, 培养, 鼓励, 抱(希望)",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "help develop, help grow",
+          "translation": "vt. 养育, 抚育, 培养, 鼓励, 抱(希望)",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 收养的, 养育的",
+        "vt. 养育, 抚育, 培养, 鼓励, 抱(希望)"
+      ],
+      "phrases": [
+        {
+          "phrase": "foster growth",
+          "meaning": "促进成长"
+        }
+      ],
+      "forms": [
+        "过去分词: fostered",
+        "现在分词: fostering",
+        "过去式: fostered",
+        "第三人称单数: fosters"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "inevitable",
+      "phonetic": "in'evitəbl",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "an unavoidable event",
+          "translation": "",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "incapable of being avoided or prevented",
+          "translation": "a. 不可避免的, 必然的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "invariably occurring or appearing",
+          "translation": "a. 不可避免的, 必然的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 不可避免的, 必然的",
+        "[法] 不可避免的, 无法规避的, 必然的"
+      ],
+      "phrases": [],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "intricate",
+      "phonetic": "'intrikit",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "having many complexly arranged elements; elaborate",
+          "translation": "a. 复杂的, 错综的, 缠结的, 难懂的",
+          "examples": [
+            {
+              "english": "The map showed an intricate network of rivers and footpaths.",
+              "chinese": "地图上标出了纵横交错的河流与小径。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 复杂的, 错综的, 缠结的, 难懂的"
+      ],
+      "phrases": [
+        {
+          "phrase": "intricate detail",
+          "meaning": "繁复的细节"
+        }
+      ],
+      "forms": [
+        "现在分词: intricating"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "nuance",
+      "phonetic": "nju:'ɑ:ns",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a subtle difference in meaning or opinion or attitude",
+          "translation": "n. 细微差别",
+          "examples": [
+            {
+              "english": "The translation misses a nuance in the original sentence.",
+              "chinese": "译文漏掉了原句中的一个细微含义。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "n. 细微差别"
+      ],
+      "phrases": [
+        {
+          "phrase": "a subtle nuance",
+          "meaning": "细微差别"
+        }
+      ],
+      "forms": [
+        "复数: nuances",
+        "过去分词: nuanced",
+        "现在分词: nuancing"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "通常指意义、语气或态度上的细微差别，常与 subtle 搭配。"
+    },
+    {
+      "word": "paradox",
+      "phonetic": "'pærədɒks",
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "(logic) a statement that contradicts itself",
+          "translation": "n. 似非而是的论点, 自相矛盾的话, 悖论, 怪人怪事",
+          "examples": [
+            {
+              "english": "It is a useful paradox: slowing down can help you learn faster.",
+              "chinese": "这是一个有用的悖论：放慢速度反而能学得更快。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "n. 似非而是的论点, 自相矛盾的话, 悖论, 怪人怪事",
+        "[化] 佯谬"
+      ],
+      "phrases": [
+        {
+          "phrase": "a curious paradox",
+          "meaning": "奇怪的悖论"
+        }
+      ],
+      "forms": [
+        "复数: paradoxes"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "指看似矛盾却可能包含真实洞见的说法或现象。"
+    },
+    {
+      "word": "perceive",
+      "phonetic": "pə'si:v",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "to become aware of through the senses",
+          "translation": "vt. 感觉, 认知, 理解, 意识到",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "become conscious of",
+          "translation": "vt. 感觉, 认知, 理解, 意识到",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 感觉, 认知, 理解, 意识到"
+      ],
+      "phrases": [],
+      "forms": [
+        "过去分词: perceived",
+        "过去式: perceived",
+        "第三人称单数: perceives",
+        "现在分词: perceiving"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "profound",
+      "phonetic": "prə'faund",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "showing intellectual penetration or emotional depth",
+          "translation": "a. 极深的, 深厚的, 深刻的, 渊博的",
+          "examples": [
+            {
+              "english": "The quiet conversation had a profound effect on him.",
+              "chinese": "那次安静的谈话给他带来了深远影响。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "of the greatest intensity; complete",
+          "translation": "a. 极深的, 深厚的, 深刻的, 渊博的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "coming from deep within one",
+          "translation": "a. 极深的, 深厚的, 深刻的, 渊博的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "situated at or extending to great depth; too deep to have been sounded or plumbed",
+          "translation": "a. 极深的, 深厚的, 深刻的, 渊博的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 极深的, 深厚的, 深刻的, 渊博的"
+      ],
+      "phrases": [
+        {
+          "phrase": "profound impact",
+          "meaning": "深远影响"
+        }
+      ],
+      "forms": [
+        "最高级: profoundest",
+        "比较级: profounder"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "reconcile",
+      "phonetic": "'rekənsail",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "come to terms",
+          "translation": "vt. 使和解, 调停, 使和谐, 使一致, 使听从",
+          "examples": [
+            {
+              "english": "They reconciled their different accounts of the same event.",
+              "chinese": "他们对同一事件的两种不同叙述做了核对。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "vt. 使和解, 调停, 使和谐, 使一致, 使听从",
+        "[经] 对帐, 使一致"
+      ],
+      "phrases": [
+        {
+          "phrase": "reconcile differences",
+          "meaning": "调和分歧"
+        }
+      ],
+      "forms": [
+        "过去分词: reconciled",
+        "现在分词: reconciling",
+        "第三人称单数: reconciles",
+        "过去式: reconciled"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "resilient",
+      "phonetic": "ri'ziliənt",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "recovering readily from adversity, depression, or the like",
+          "translation": "a. 弹回的, 有弹力的",
+          "examples": [
+            {
+              "english": "The young trees proved resilient after a difficult winter.",
+              "chinese": "经历严冬后，这些幼树展现出了顽强的生命力。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 弹回的, 有弹力的",
+        "[医] 回弹的, 回能的"
+      ],
+      "phrases": [
+        {
+          "phrase": "a resilient community",
+          "meaning": "有韧性的社区"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "既可用于材料回弹，也常用于人、社区或系统从挫折中恢复。"
+    },
+    {
+      "word": "serene",
+      "phonetic": "si'ri:n",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "completely clear and fine",
+          "translation": "a. 宁静的, 沉着的, 安详的, 晴朗的",
+          "examples": [
+            {
+              "english": "The lake was serene in the early morning.",
+              "chinese": "清晨的湖面宁静安详。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 宁静的, 沉着的, 安详的, 晴朗的",
+        "n. 晴朗, 平静"
+      ],
+      "phrases": [
+        {
+          "phrase": "a serene atmosphere",
+          "meaning": "宁静的氛围"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "subtle",
+      "phonetic": "'sʌtl",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "able to make fine distinctions",
+          "translation": "a. 敏锐的, 精细的, 狡猾的, 稀薄的, 灵巧的, 微妙的",
+          "examples": [
+            {
+              "english": "There is a subtle difference between confidence and certainty.",
+              "chinese": "自信与笃定之间存在细微差别。"
+            }
+          ]
+        }
+      ],
+      "translations": [
+        "a. 敏锐的, 精细的, 狡猾的, 稀薄的, 灵巧的, 微妙的",
+        "[医] 锐敏的; 精细的"
+      ],
+      "phrases": [],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "既可指差别细微，也可指人敏锐或手法巧妙，需要结合语境理解。"
+    },
+    {
+      "word": "sustain",
+      "phonetic": "sə'stein",
+      "senses": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "supply with necessities and support",
+          "translation": "vt. 承受, 支持, 供养, 继续, 忍受, 蒙受, 证实, 准许",
+          "examples": [
+            {
+              "english": "A short break can help sustain your attention for longer.",
+              "chinese": "短暂休息有助于让注意力维持得更久。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "admit as valid",
+          "translation": "vt. 承受, 支持, 供养, 继续, 忍受, 蒙受, 证实, 准许",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "vt. 承受, 支持, 供养, 继续, 忍受, 蒙受, 证实, 准许",
+        "[电] 持续"
+      ],
+      "phrases": [
+        {
+          "phrase": "sustain attention",
+          "meaning": "维持注意力"
+        }
+      ],
+      "forms": [
+        "过去分词: sustained",
+        "现在分词: sustaining",
+        "过去式: sustained",
+        "第三人称单数: sustains"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "tranquil",
+      "phonetic": "'træŋkwil",
+      "senses": [
+        {
+          "partOfSpeech": "definition",
+          "definition": "s (of a body of water) free from disturbance by heavy waves",
+          "translation": "",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "definition",
+          "definition": "s not agitated; without losing self-possession",
+          "translation": "",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 安静的"
+      ],
+      "phrases": [],
+      "forms": [
+        "复数: tranquils"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "versatile",
+      "phonetic": "'və:sətail",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "having great diversity or variety",
+          "translation": "a. 多才多艺的, 万用的, 万向的",
+          "examples": [
+            {
+              "english": "The notebook is versatile enough for notes, sketches, and plans.",
+              "chinese": "这个笔记本足够灵活，可记录笔记、速写和计划。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "changeable or inconstant",
+          "translation": "a. 多才多艺的, 万用的, 万向的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "competent in many areas and able to turn with ease from one thing to another",
+          "translation": "a. 多才多艺的, 万用的, 万向的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "able to move freely in all directions",
+          "translation": "a. 多才多艺的, 万用的, 万向的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 多才多艺的, 万用的, 万向的"
+      ],
+      "phrases": [
+        {
+          "phrase": "a versatile tool",
+          "meaning": "多用途工具"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": "常修饰工具、材料或人，强调能适应多种用途或任务，而非单纯“很多”。"
+    },
+    {
+      "word": "vulnerable",
+      "phonetic": "'vʌlnərəbl",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "susceptible to attack",
+          "translation": "a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的",
+          "examples": [
+            {
+              "english": "Beginners are more vulnerable to discouragement after a single mistake.",
+              "chinese": "初学者在犯一次错误后更容易因挫败而气馁。"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "susceptible to criticism or persuasion or temptation",
+          "translation": "a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "capable of being wounded or hurt",
+          "translation": "a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的",
+        "[医] 易损的"
+      ],
+      "phrases": [
+        {
+          "phrase": "vulnerable to",
+          "meaning": "易受……影响"
+        }
+      ],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "meticulous",
+      "phonetic": "mə'tikjuləs",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "marked by precise accordance with details",
+          "translation": "a. 一丝不苟的, 精确的, 过细的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "marked by extreme care in treatment of details",
+          "translation": "a. 一丝不苟的, 精确的, 过细的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 一丝不苟的, 精确的, 过细的"
+      ],
+      "phrases": [],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "candid",
+      "phonetic": "'kændid",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "informal or natural; especially caught off guard or unprepared",
+          "translation": "a. 坦白的, 率直的, 公正的",
+          "examples": []
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "openly straightforward and direct without reserve or secretiveness",
+          "translation": "a. 坦白的, 率直的, 公正的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 坦白的, 率直的, 公正的"
+      ],
+      "phrases": [],
+      "forms": [
+        "复数: candids"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    },
+    {
+      "word": "eloquent",
+      "phonetic": "'eləkwənt",
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "expressing yourself readily, clearly, effectively",
+          "translation": "a. 雄辩的, 有口才的, 有说服力的",
+          "examples": []
+        }
+      ],
+      "translations": [
+        "a. 雄辩的, 有口才的, 有说服力的"
+      ],
+      "phrases": [],
+      "forms": [],
+      "synonyms": [],
+      "antonyms": [],
+      "usageNote": ""
+    }
+  ]
+}

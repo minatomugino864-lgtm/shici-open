@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "kind": "shici-wordlist",
+  "id": "open-starter",
+  "name": "Open Starter · 理解一个词",
+  "description": "40 个适合体验词典阅读的英文词，含词性、英文释义、中文释义、搭配与原创例句。",
+  "language": "en",
+  "createdAt": "2026-12-01",
+  "license": "MIT for this compilation and original annotations",
+  "source": {
+    "name": "ECDICT",
+    "repository": "https://github.com/skywind3000/ECDICT",
+    "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "csvUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+    "csvSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/LICENSE",
+    "licenseSha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f",
+    "transformation": "Selected 40 rows, normalised phonetics, parsed senses, and added original examples, phrases, and usage notes authored for Shici."
+  },
+  "entries": [
+    {
+      "id": "open-starter:abandon",
+      "word": "abandon",
+      "phonetic": "ə'bændən",
+      "primaryMeaning": "vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵",
+      "tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:abundant",
+      "word": "abundant",
+      "phonetic": "ə'bʌndənt",
+      "primaryMeaning": "a. 丰富的, 充分的, 大量的",
+      "tags": [
+        "gk",
+        "cet4",
+        "ky",
+        "toefl",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:accompany",
+      "word": "accompany",
+      "phonetic": "ə'kʌmpəni",
+      "primaryMeaning": "vt. 陪伴, 伴随, 补充, 为...伴奏",
+      "tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:acknowledge",
+      "word": "acknowledge",
+      "phonetic": "ək'nɒlidʒ",
+      "primaryMeaning": "vt. 承认, 告知收悉, 答谢, 报偿",
+      "tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:advocate",
+      "word": "advocate",
+      "phonetic": "'ædvəkeit",
+      "primaryMeaning": "n. 提倡者, 拥护者",
+      "tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:ambiguous",
+      "word": "ambiguous",
+      "phonetic": "æm'bigjuəs",
+      "primaryMeaning": "a. 不明确的, 模棱两可的",
+      "tags": [
+        "gk",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:anticipate",
+      "word": "anticipate",
+      "phonetic": "æn'tisipeit",
+      "primaryMeaning": "vt. 预期, 占先, 加速, 提前使用",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:articulate",
+      "word": "articulate",
+      "phonetic": "ɑ:'tikjulit",
+      "primaryMeaning": "a. 发音清晰的, 口才好的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:assume",
+      "word": "assume",
+      "phonetic": "ə'sju:m",
+      "primaryMeaning": "vt. 假定, 承担, 呈现",
+      "tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:coherent",
+      "word": "coherent",
+      "phonetic": "kəu'hiərənt",
+      "primaryMeaning": "a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:contemplate",
+      "word": "contemplate",
+      "phonetic": "'kɒntempleit",
+      "primaryMeaning": "vt. 注视, 沉思, 盘算",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:convey",
+      "word": "convey",
+      "phonetic": "kən'vei",
+      "primaryMeaning": "vt. 传达, 运输, 转让",
+      "tags": [
+        "gk",
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:discern",
+      "word": "discern",
+      "phonetic": "di'zə:n",
+      "primaryMeaning": "v. 辨别, 看清楚, 了解",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:elaborate",
+      "word": "elaborate",
+      "phonetic": "i'læbəreit",
+      "primaryMeaning": "a. 精细的, 详尽的, 精心计划(或制作)的",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:elusive",
+      "word": "elusive",
+      "phonetic": "i'lu:siv",
+      "primaryMeaning": "a. 难懂的, 易忘的, 难以捉摸的",
+      "tags": [
+        "toefl",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:emerge",
+      "word": "emerge",
+      "phonetic": "i'mə:dʒ",
+      "primaryMeaning": "vi. 浮现, 形成, 出现, (事实)显露",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ]
+    },
+    {
+      "id": "open-starter:empathy",
+      "word": "empathy",
+      "phonetic": "'empæθik",
+      "primaryMeaning": "n. 移情作用, 共鸣",
+      "tags": [
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:endorse",
+      "word": "endorse",
+      "phonetic": "in'dɒ:s",
+      "primaryMeaning": "vt. 支持, 赞同, 背书于, 签署",
+      "tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:ephemeral",
+      "word": "ephemeral",
+      "phonetic": "i'femərəl",
+      "primaryMeaning": "a. 朝生暮死的, 短命的, 短暂的",
+      "tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:evoke",
+      "word": "evoke",
+      "phonetic": "i'vəuk",
+      "primaryMeaning": "vt. 唤起, 引起, 召(魂)",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:feasible",
+      "word": "feasible",
+      "phonetic": "'fi:zəbl",
+      "primaryMeaning": "a. 能实行的, 可行的, 适宜的",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:flourish",
+      "word": "flourish",
+      "phonetic": "'flʌriʃ",
+      "primaryMeaning": "vi. 繁荣, 茂盛, 活跃, 手舞足蹈",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:foster",
+      "word": "foster",
+      "phonetic": "'fɒstə",
+      "primaryMeaning": "a. 收养的, 养育的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:inevitable",
+      "word": "inevitable",
+      "phonetic": "in'evitəbl",
+      "primaryMeaning": "a. 不可避免的, 必然的",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ]
+    },
+    {
+      "id": "open-starter:intricate",
+      "word": "intricate",
+      "phonetic": "'intrikit",
+      "primaryMeaning": "a. 复杂的, 错综的, 缠结的, 难懂的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:nuance",
+      "word": "nuance",
+      "phonetic": "nju:'ɑ:ns",
+      "primaryMeaning": "n. 细微差别",
+      "tags": [
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:paradox",
+      "word": "paradox",
+      "phonetic": "'pærədɒks",
+      "primaryMeaning": "n. 似非而是的论点, 自相矛盾的话, 悖论, 怪人怪事",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:perceive",
+      "word": "perceive",
+      "phonetic": "pə'si:v",
+      "primaryMeaning": "vt. 感觉, 认知, 理解, 意识到",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ]
+    },
+    {
+      "id": "open-starter:profound",
+      "word": "profound",
+      "phonetic": "prə'faund",
+      "primaryMeaning": "a. 极深的, 深厚的, 深刻的, 渊博的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:reconcile",
+      "word": "reconcile",
+      "phonetic": "'rekənsail",
+      "primaryMeaning": "vt. 使和解, 调停, 使和谐, 使一致, 使听从",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:resilient",
+      "word": "resilient",
+      "phonetic": "ri'ziliənt",
+      "primaryMeaning": "a. 弹回的, 有弹力的",
+      "tags": [
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:serene",
+      "word": "serene",
+      "phonetic": "si'ri:n",
+      "primaryMeaning": "a. 宁静的, 沉着的, 安详的, 晴朗的",
+      "tags": [
+        "toefl",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:subtle",
+      "word": "subtle",
+      "phonetic": "'sʌtl",
+      "primaryMeaning": "a. 敏锐的, 精细的, 狡猾的, 稀薄的, 灵巧的, 微妙的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:sustain",
+      "word": "sustain",
+      "phonetic": "sə'stein",
+      "primaryMeaning": "vt. 承受, 支持, 供养, 继续, 忍受, 蒙受, 证实, 准许",
+      "tags": [
+        "cet4",
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:tranquil",
+      "word": "tranquil",
+      "phonetic": "'træŋkwil",
+      "primaryMeaning": "a. 安静的",
+      "tags": [
+        "cet6",
+        "toefl"
+      ]
+    },
+    {
+      "id": "open-starter:versatile",
+      "word": "versatile",
+      "phonetic": "'və:sətail",
+      "primaryMeaning": "a. 多才多艺的, 万用的, 万向的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:vulnerable",
+      "word": "vulnerable",
+      "phonetic": "'vʌlnərəbl",
+      "primaryMeaning": "a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:meticulous",
+      "word": "meticulous",
+      "phonetic": "mə'tikjuləs",
+      "primaryMeaning": "a. 一丝不苟的, 精确的, 过细的",
+      "tags": [
+        "toefl",
+        "ielts",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:candid",
+      "word": "candid",
+      "phonetic": "'kændid",
+      "primaryMeaning": "a. 坦白的, 率直的, 公正的",
+      "tags": [
+        "toefl",
+        "gre"
+      ]
+    },
+    {
+      "id": "open-starter:eloquent",
+      "word": "eloquent",
+      "phonetic": "'eləkwənt",
+      "primaryMeaning": "a. 雄辩的, 有口才的, 有说服力的",
+      "tags": [
+        "cet6",
+        "ky",
+        "toefl",
+        "ielts"
+      ]
+    }
+  ]
+}

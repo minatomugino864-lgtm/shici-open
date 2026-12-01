@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01",
+  "wordlist": "open-starter.wordlist.json",
+  "dictionary": "open-starter.dictionary.json",
+  "counts": {
+    "words": 40,
+    "dictionaryEntries": 40
+  }
+}
