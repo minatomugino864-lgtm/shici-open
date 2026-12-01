@@ -75,6 +75,24 @@ Date: 2026-12-01
 - final mobile and desktop screenshots captured from the generated sample data;
 - social preview checked visually and linked in the README.
 
+## Independent repository and cloud verification
+
+- A clean local clone of the new repository installed dependencies from
+  `package-lock.json` and passed the complete command sequence above without
+  using the original development directory.
+- GitHub Actions CI passed on the public repository:
+  <https://github.com/minatomugino864-lgtm/shici-open/actions/runs/46676660472>
+- The GitHub Pages deployment workflow built the subpath bundle, ran
+  `npm run test:pages`, uploaded it and deployed successfully:
+  <https://github.com/minatomugino864-lgtm/shici-open/actions/runs/46676660938>
+- Public HTTPS acceptance at
+  <https://minatomugino864-lgtm.github.io/shici-open/> passed: HTTP 200,
+  standalone manifest, `/shici-open/` scope and start URL, active service
+  worker, zero failed requests, one answer persisted across reload, and a
+  four-choice study card after an offline cold reload.
+
+Machine-readable evidence is in [TEST_EVIDENCE.json](./TEST_EVIDENCE.json).
+
 ## Not yet verified
 
 These must not be reported as passing without physical evidence:

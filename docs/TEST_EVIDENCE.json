@@ -1,0 +1,117 @@
+{
+  "project": "Shici Open",
+  "version": "0.1.0",
+  "verifiedSourceCommit": "d6590b3b2cfee190308f9866773478b030a04e13",
+  "generatedAt": "2026-12-01T15:16:25Z",
+  "environment": {
+    "macOS": true,
+    "node": "26.14.0",
+    "npm": "11.11.0",
+    "swift": "6 command-line toolchain",
+    "fullXcodeAvailable": false
+  },
+  "local": {
+    "publicTreeAudit": {
+      "command": "npm run audit",
+      "passed": true,
+      "files": 118,
+      "sizeMiB": 10.28
+    },
+    "lint": {
+      "command": "npm run lint",
+      "passed": true
+    },
+    "typecheck": {
+      "command": "npm run typecheck",
+      "passed": true
+    },
+    "unitAndIntegration": {
+      "command": "npm test",
+      "passed": true,
+      "testFiles": 5,
+      "tests": 29
+    },
+    "browserAcceptance": {
+      "command": "npm run test:e2e",
+      "passed": true,
+      "projects": [
+        "mobile-safari",
+        "desktop-chromium"
+      ],
+      "tests": 12
+    },
+    "rootBuild": {
+      "command": "npm run build",
+      "passed": true,
+      "pwaPrecacheEntries": 18,
+      "pwaPrecacheKiB": 4127.37
+    },
+    "githubPagesPathAndOffline": {
+      "command": "VITE_BASE_PATH=/shici-open/ npm run build && npm run test:pages",
+      "passed": true,
+      "manifestStartUrl": "/shici-open/",
+      "offlineColdLoad": true
+    },
+    "swiftCore": {
+      "command": "npm run test:ios-core",
+      "passed": true,
+      "notes": "ShiciSelfCheck passed; the SwiftUI application was not compiled without full Xcode."
+    },
+    "cleanClone": {
+      "pathType": "independent temporary clone of the new repository history",
+      "dependencyInstall": "npm ci",
+      "passed": true,
+      "commands": [
+        "npm run audit",
+        "npm run lint",
+        "npm run typecheck",
+        "npm test",
+        "npm run build",
+        "npx playwright install chromium",
+        "npm run test:e2e",
+        "VITE_BASE_PATH=/shici-open/ npm run build",
+        "npm run test:pages",
+        "npm run test:ios-core"
+      ]
+    }
+  },
+  "githubActions": {
+    "ci": {
+      "runId": 46676660472,
+      "conclusion": "success",
+      "url": "https://github.com/minatomugino864-lgtm/shici-open/actions/runs/46676660472"
+    },
+    "pagesDeployment": {
+      "runId": 46676660938,
+      "conclusion": "success",
+      "url": "https://github.com/minatomugino864-lgtm/shici-open/actions/runs/46676660938"
+    }
+  },
+  "publicDeployment": {
+    "url": "https://minatomugino864-lgtm.github.io/shici-open/",
+    "https": true,
+    "httpStatus": 200,
+    "manifest": {
+      "name": "拾词 Shici · 开源词汇学习",
+      "startUrl": "/shici-open/",
+      "scope": "/shici-open/",
+      "display": "standalone",
+      "icons": 3
+    },
+    "serviceWorkerController": true,
+    "offlineColdLoad": true,
+    "answerChoicesOffline": 4,
+    "answerPersistedBeforeReload": true,
+    "answerPersistedAfterReload": true,
+    "failedRequests": []
+  },
+  "notVerified": [
+    "physical iPhone Safari and Home Screen installation",
+    "iOS airplane-mode cold launch on a physical device",
+    "signed native iOS build and simulator run in full Xcode",
+    "Windows/Linux hardware testing",
+    "Firefox testing",
+    "MDX/MDD direct import",
+    "multi-device account synchronization"
+  ]
+}
